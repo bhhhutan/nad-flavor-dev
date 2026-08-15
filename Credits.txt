@@ -1,0 +1,16 @@
+CREDITS:
+
+The North America Divided Dev Team and BattleSkorpion for creating the mod itself.
+
+Kaiserreich:
+-Latin American voiceovers
+-Generic Portraits
+
+Kaiserredux:
+-Portraits/Flags
+
+Southern Victory
+-Dixie voiceovers
+
+Voices For Canada
+-Canadian voiceovers

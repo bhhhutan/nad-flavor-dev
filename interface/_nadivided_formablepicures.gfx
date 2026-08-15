@@ -1,0 +1,36 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_new_france"
+		texturefile = "gfx/interface/decisions/new_france.dds"
+	}
+	spriteType = {
+		name = "GFX_western_reserve"
+		texturefile = "gfx/interface/decisions/western_reserve.dds"
+	}
+	spriteType = {
+		name = "GFX_greater_greater_virginia"
+		texturefile = "gfx/interface/decisions/greater_greather_virginia.dds"
+	}
+	spriteType = {
+		name = "GFX_new_afrika"
+		texturefile = "gfx/interface/decisions/new_afrika.dds"
+	}
+	spriteType = {
+		name = "GFX_generic_canada"
+		texturefile = "gfx/interface/decisions/generic_canada.dds"
+	}
+	spriteType = {
+		name = "GFX_delmarva"
+		texturefile = "gfx/interface/decisions/delmarva.dds"
+	}
+	spriteType = {
+		name = "GFX_columbia"
+		texturefile = "gfx/interface/decisions/columbia.dds"
+	}
+	spriteType = {
+		name = "GFX_vespuccia"
+		texturefile = "gfx/interface/decisions/vespuccia.dds"
+	}
+}#END
+
+

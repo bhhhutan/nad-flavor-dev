@@ -1,0 +1,53 @@
+add_namespace = canal
+
+
+country_event = {
+    id = canal.1
+    title = canal.1.t
+    desc = canal.1.d
+    #picture = GFX_
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = canal.1.a
+        
+        add_stability = 0.05
+		add_political_power = 25
+    }
+}
+
+country_event = {
+    id = canal.2
+    title = canal.2.t
+    desc = canal.2.d
+    #picture = GFX_
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = canal.2.a
+        
+        add_war_support = 0.05
+		add_political_power = 50
+    }
+}
+
+country_event = {
+    id = canal.3
+    title = canal.3.t
+    desc = canal.3.d
+    #picture = GFX_
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = canal.3.a
+        
+        add_ideas = LON_strained_garrison   
+        complete_national_focus = LON_something_stirs
+    }
+}

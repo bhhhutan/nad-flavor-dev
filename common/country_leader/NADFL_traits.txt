@@ -1,0 +1,22 @@
+leader_traits = {
+    french_conqueror = {
+		random = no
+		justify_war_goal_time = -0.50
+	}
+
+	dark_brandon = {
+		random = no
+		stability_factor = 0.07
+		war_support_factor = 0.07
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		annex_cost_factor = -0.5
+		justify_war_goal_time = -0.75
+		progressivism_drift = 0.03
+	}
+
+	sleepy = {
+		random = no
+		political_power_gain = -0.1
+	}
+}

@@ -1,0 +1,3225 @@
+﻿add_namespace = naflavor
+add_namespace = naflavor_newfrance
+add_namespace = naflavor_formable
+
+
+#########################################################
+# Most of these events fire independently of focus tree completion rewards or event rewards so it doesnt fuck with update content when they release
+# Way less work for me!!!
+#########################################################
+
+
+########### NON-FORMABLE NEWS EVENTS
+country_event = {
+	id = naflavor.1
+	title = naflavor.1.t
+	desc = naflavor.1.d
+	picture = GFX_naflavorstart
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor.1.a
+	}
+}
+
+news_event = { #Pennsylvanian Anarchy
+	id = naflavor.2
+	title = naflavor.2.t
+	desc = naflavor.2.d
+	picture = GFX_nadflnewsanarchy
+
+	trigger = {
+		SPA = {
+			has_completed_focus = SPA_embrace_anarchy
+		}
+		NOT = {
+			has_global_flag = NAFL_SPA_anarchy_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SPA_anarchy_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.2.a
+		trigger = {
+			original_tag = SPA
+		}
+	}
+
+	option = {
+		name = naflavor.2.b
+		trigger = {
+			NOT = { original_tag = SPA }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.2.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+###################################################
+###### TEXAS LEADERS
+###################################################
+news_event = { #Hiram Evans
+	id = naflavor.3
+	title = naflavor.3.t
+	desc = naflavor.3.d
+	picture = GFX_texasklan
+
+	trigger = {
+		STX = {
+			has_completed_focus = STX_elect_hiram_wesley_evans
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_hiram_elected
+		}
+	}
+	immediate = {
+		set_global_flag  = NAFL_STX_hiram_elected
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.3.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.3.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.3.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+
+news_event = { #O'Daniel
+	id = naflavor.4
+	title = naflavor.4.t
+	desc = naflavor.4.d
+	picture = GFX_texasodaniel
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		STX = {
+			has_completed_focus = STX_elect_w_lee_o_daniel
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_odaniel_elected
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_STX_odaniel_elected
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.4.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.4.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.4.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+
+news_event = { #Jumbo
+	id = naflavor.5
+	title = naflavor.5.t
+	desc = naflavor.5.d
+	picture = GFX_texasjumbo
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+
+	trigger = {
+		STX = {
+			has_completed_focus = STX_elect_lyndon_b_johnson
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_johnson_elected
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_STX_johnson_elected
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.5.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.5.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.5.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+
+news_event = { #Ferguson
+	id = naflavor.6
+	title = naflavor.6.t
+	desc = naflavor.6.d
+	picture = GFX_texasferguson
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		STX = {
+			has_completed_focus = STX_elect_miriam_a_ferguson
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_ferguson_elected
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_STX_ferguson_elected
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.6.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.6.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.6.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+
+news_event = { #Allred
+	id = naflavor.7
+	title = naflavor.7.t
+	desc = naflavor.7.d
+	picture = GFX_texasallred
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		STX = {
+			has_completed_focus = STX_james_allred_wins_the_election
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_allred_elected
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_STX_allred_elected
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.7.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.7.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.7.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+
+news_event = { #Unionists
+	id = naflavor.8
+	title = naflavor.8.t
+	desc = naflavor.8.d
+	picture = GFX_texasunionists
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		STX = {
+			has_completed_focus = STX_Unionists_Storm_Austin
+		}
+		NOT = {
+			has_global_flag = NAFL_STX_unionists_elected
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_STX_unionists_elected
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.8.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.8.b
+		trigger = {
+			NOT = { original_tag = STX }
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = SOK }
+		}
+	}
+
+	option = {
+		name = naflavor.8.c
+		
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+}
+###################################################
+
+news_event = { #Long becomes leader
+	id = naflavor.9
+	title = naflavor.9.t
+	desc = naflavor.9.d
+	picture = GFX_hueylong2
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+
+	trigger = {
+		SLA = {
+			has_country_flag = SLA_huey_is_leader
+		}
+		NOT = {
+			has_global_flag = NAFL_SLA_huey_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SLA_huey_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.9.a
+		trigger = {
+			original_tag = SLA
+		}
+	}
+
+	option = {
+		name = naflavor.9.b
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.9.c
+		
+		trigger = {
+			NOT = { original_tag = SLA }
+			NOT = { original_tag = STX }
+		}
+	}	
+}
+
+news_event = { #Third Red River War
+	id = naflavor.10
+	title = naflavor.10.t
+	desc = naflavor.10.d
+	picture = GFX_thirdrrw
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		STX = {
+			has_country_flag = STX_rrw3_start
+		}
+		NOT = {
+			has_global_flag = NAFL_third_rrw_news_fire
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_third_rrw_news_fire
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.10.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.10.b
+		trigger = {
+			OR = {
+				original_tag = SLA
+				original_tag = SOK
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.10.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SLA 
+				original_tag = SOK
+				original_tag = STX
+			}
+		}
+	}	
+}
+
+news_event = { #Texas unites klans - decision trigger
+	id = naflavor.11
+	title = naflavor.11.t
+	desc = naflavor.11.d
+	picture = GFX_unitedklans
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.11.a
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.11.b
+		trigger = {
+			NOT = {
+				original_tag = STX
+			}
+			has_country_flag = KKK_led_USA_state
+		}
+	}
+
+	option = {
+		name = naflavor.11.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = STX
+			}
+		}
+	}
+}
+
+news_event = { #curley coup
+	id = naflavor.12
+	title = naflavor.12.t
+	desc = naflavor.12.d
+	picture = GFX_curleywin
+
+	#is_triggered_only = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Curley_Coup
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_curley_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SMA_curley_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.12.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.12.b
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.12.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SMA
+			}
+		}
+	}
+}
+
+news_event = { #hurley wins
+	id = naflavor.13
+	title = naflavor.13.t
+	desc = naflavor.13.d
+	picture = GFX_hurleywin
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Hurly_General_President
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_hurley_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SMA_hurley_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.13.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.13.b
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.13.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SMA
+			}
+			NOT = { 
+				is_new_england_nation_trigger = yes
+			}
+		}
+	}
+}
+
+news_event = { #moderate republican generic
+	id = naflavor.14
+	title = naflavor.14.t
+	desc = naflavor.14.d
+	picture = GFX_moderaterepublicanwin
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Moderate_republicans
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_moderate_republican_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SMA_moderate_republican_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.14.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.14.b
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.14.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SMA
+			}
+			NOT = { 
+				is_new_england_nation_trigger = yes
+			}
+		}
+	}
+}
+
+news_event = { #weeks republican win
+	id = naflavor.15
+	title = naflavor.15.t
+	desc = naflavor.15.d
+	picture = GFX_weekswin
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Weeks_Republicans
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_weeks_republican_news
+		}
+	}
+
+	immediate = {
+		set_global_flag  = NAFL_SMA_weeks_republican_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.15.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.15.b
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.15.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SMA
+			}
+			NOT = { 
+				is_new_england_nation_trigger = yes
+			}
+		}
+	}
+}
+
+news_event = { #communist revolution
+	id = naflavor.16
+	title = naflavor.16.t
+	desc = naflavor.16.d
+	picture = GFX_communistrevolution
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Hood_Leads_the_Revolution
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_communist_news
+		}
+	}
+	immediate = {
+		set_global_flag  = NAFL_SMA_communist_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.16.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.16.b
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.16.c
+		
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			has_government = communism
+		}
+	}
+}
+
+news_event = { #wickliffe takeover
+	id = naflavor.17
+	title = naflavor.17.t
+	desc = naflavor.17.d
+	picture = GFX_eugenics
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	major = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Wickliffes_Coup
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_wickliffe_news
+		}
+	}
+	immediate = {
+		set_global_flag  = NAFL_SMA_wickliffe_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.17.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.17.b
+		trigger = {
+			NOT = {
+				original_tag = SMA
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.17.c
+		
+		trigger = {
+			NOT = { 
+				original_tag = SMA
+			}
+			NOT = { 
+				is_new_england_nation_trigger = yes
+			}
+		}
+	}
+}
+
+news_event = { #SRI national guard takeover
+	id = naflavor.18
+	title = naflavor.18.t
+	desc = naflavor.18.d
+	picture = GFX_SRIcoup
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SRI = {
+			has_completed_focus = SRI_army_coup
+		}
+		NOT = {
+			has_global_flag = NAFL_SRI_army_coup_news
+		}
+	}
+	immediate = {
+		set_global_flag  = NAFL_SRI_army_coup_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.18.a
+		trigger = {
+			original_tag = SRI
+		}
+	}
+
+	option = {
+		name = naflavor.18.b
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+			NOT = {
+				has_government = communism
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.18.c
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+			has_government = communism
+		}
+	}
+}
+
+news_event = { #new england faction
+	id = naflavor.19
+	title = naflavor.19.t
+	desc = naflavor.19.d
+	picture = GFX_SRI_faction
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SRI = {
+			has_completed_focus = SRI_reach_out_to_our_neighbors
+		}
+		NOT = {
+			has_global_flag = NAFL_SRI_newengland_faction_news
+		}
+	}
+	immediate = {
+		set_global_flag  = NAFL_SRI_newengland_faction_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.19.a
+		trigger = {
+			original_tag = SRI
+		}
+	}
+
+	option = {
+		name = naflavor.19.b
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+			NOT = {
+				is_new_england_nation_trigger = yes
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.19.c
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+			is_new_england_nation_trigger = yes
+		}
+	}
+}
+
+news_event = { #dc maryland war
+	id = naflavor.20
+	title = naflavor.20.t
+	desc = naflavor.20.d
+	picture = GFX_WDC_marlyand
+
+	major = yes
+
+	is_triggered_only = yes
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.20.a
+		trigger = {
+			original_tag = WDC
+		}
+	}
+
+	option = {
+		name = naflavor.20.b
+		trigger = {
+			original_tag = SMD
+		}
+	}
+
+	option = {
+		name = naflavor.20.c
+		trigger = {
+			NOT = {
+				original_tag = SMD
+			}
+			NOT = {
+				original_tag = WDC
+			}
+		}
+	}
+}
+
+### usastates_news.44
+news_event = { #TEX wins RRW
+	id = naflavor.21
+	title = naflavor.21.t
+	desc = naflavor.21.d
+	picture = GFX_newsevent44
+
+	#is_triggered_only = yes
+	major = yes
+	trigger = {
+		SOK = {
+			has_country_flag = texas_stalemate_rrw
+		}
+		NOT = {
+			has_global_flag = NAFL_rrw_stalemate_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_rrw_statemate_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	#fire_only_once = yes
+
+
+	option = {
+		name = naflavor.21.a
+		trigger = {
+		STX = { 
+		has_completed_focus = STX_Victory_in_Red_river_war2
+		}
+		}
+	}
+}
+
+### usastates_news.45
+news_event = { #SLA wins RRW
+	id = naflavor.22
+	title = naflavor.22.t
+	desc = naflavor.22.d
+	picture = GFX_newsevent45
+
+	major = yes
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SOK = {
+			has_country_flag = texas_loss_rrw
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.22.a
+		trigger = {
+			original_tag = SLA
+			original_tag = SOK
+		}
+	}
+
+	option = {
+		name = naflavor.22.b
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.22.c
+		trigger = {
+			NOT = {
+				original_tag = SLA
+				original_tag = SOK
+				original_tag = STX
+			}
+		}
+	}
+}
+
+### usastates_news.46
+news_event = { #Ohio War
+	id = naflavor.23
+	title = naflavor.23.t
+	desc = naflavor.23.d
+	picture = GFX_newsevent46
+
+	major = yes
+
+	trigger = { 
+		SOH = {
+			has_offensive_war_with = SIN
+		}
+		NOT = { has_global_flag = ohio_attacked_kentucky }
+	}
+
+	immediate = {
+		set_global_flag = ohio_attacked_kentucky
+	}
+
+	option = {
+		name = naflavor.23.a
+		trigger = {
+			original_tag = SOH
+		}
+	}
+
+	option = {
+		name = naflavor.23.b
+		trigger = {
+			original_tag = SIN
+			original_tag = SKY
+			original_tag = SIL
+		}
+	}
+
+	option = {
+		name = naflavor.23.c
+		trigger = {
+			NOT = {
+				original_tag = SIN
+				original_tag = SKY
+				original_tag = SIL
+				original_tag = SOH
+			}
+		}
+	}
+}
+
+news_event = { #Long assassinated
+	id = naflavor.24
+	title = naflavor.24.t
+	desc = naflavor.24.d
+	picture = GFX_hueyfuckingdies
+
+	major = yes
+	trigger = {
+		SLA ={
+			has_idea = SLA_goodbye_huey
+		}
+		NOT = {
+			has_global_flag = NAFL_SLA_huey_dead_asf
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SLA_huey_dead_asf
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	
+
+	option = {
+		name = naflavor.24.a
+		trigger = {
+			original_tag = SLA
+		}
+	}
+
+	option = {
+		name = naflavor.24.b
+		trigger = {
+			original_tag = STX
+		}
+	}
+
+	option = {
+		name = naflavor.24.c
+		trigger = {
+			NOT = {
+				original_tag = SLA
+				original_tag = STX
+			}
+		}
+	}
+}
+
+news_event = { #New Orleans secedes
+	id = naflavor.25
+	title = naflavor.25.t
+	desc = naflavor.25.d
+	picture = GFX_neworleans
+
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = naflavor.25.a
+		trigger = {
+			original_tag = SLA
+		}
+	}
+
+	option = {
+		name = naflavor.25.b
+		trigger = {
+			tag = ORL
+		}
+	}
+
+	option = {
+		name = naflavor.25.c
+		trigger = {
+			NOT = {
+				original_tag = SLA
+				tag = ORL
+			}
+		}
+	}
+}
+
+news_event = { #Virginia Monarchy
+	id = naflavor.26
+	title = naflavor.26.t
+	desc = naflavor.26.d
+	picture = GFX_SVA_monarchy
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SVA = {
+			has_completed_focus = SVA_monarch_lee
+		}
+		NOT = {
+			has_global_flag = NAFL_SVA_monarch_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SVA_monarch_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.26.a
+		trigger = {
+			original_tag = SVA
+		}
+	}
+
+	option = {
+		name = naflavor.26.b
+		trigger = {
+			tag = WDC
+		}
+	}
+
+	option = {
+		name = naflavor.26.c
+		trigger = {
+			NOT = {
+				original_tag = SVA
+				original_tag = WDC
+			}
+		}
+	}
+}
+
+news_event = { #Virginia Army Coup
+	id = naflavor.27
+	title = naflavor.27.t
+	desc = naflavor.27.d
+	picture = GFX_SVA_armycoup
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SVA = {
+			has_completed_focus = SVA_army_rule
+		}
+		NOT = {
+			has_global_flag = NAFL_SVA_army_rule_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SVA_army_rule_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.27.a
+		trigger = {
+			original_tag = SVA
+		}
+	}
+
+	option = {
+		name = naflavor.27.b
+		trigger = {
+			tag = WDC
+		}
+	}
+
+	option = {
+		name = naflavor.27.c
+		trigger = {
+			NOT = {
+				original_tag = SVA
+				original_tag = WDC
+			}
+		}
+	}
+}
+
+news_event = { #Hoey Wins
+	id = naflavor.28
+	title = naflavor.28.t
+	desc = naflavor.28.d
+	picture = GFX_hoeywin
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SNC = {
+			has_completed_focus = SNC_hoey_presidency
+		}
+		NOT = {
+			has_global_flag = NAFL_SNC_hoey_wins_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SNC_hoey_wins_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.28.a
+		trigger = {
+			original_tag = SNC
+		}
+	}
+
+	option = {
+		name = naflavor.28.b
+		trigger = {
+			NOT = {
+				tag = SNC
+			}
+		}
+	}
+}
+
+news_event = { #Silver Legion wins
+	id = naflavor.29
+	title = naflavor.29.t
+	desc = naflavor.29.d
+	picture = GFX_pelleywin
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SNC = {
+			has_completed_focus = SNC_silver_legion
+		}
+		NOT = {
+			has_global_flag = NAFL_SNC_pelley_wins_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SNC_pelley_wins_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.29.a
+		trigger = {
+			original_tag = SNC
+		}
+	}
+
+	option = {
+		name = naflavor.29.b
+		trigger = {
+			NOT = {
+				tag = SNC
+			}
+		}
+	}
+}
+
+news_event = { #Populist Triumph
+	id = naflavor.30
+	title = naflavor.30.t
+	desc = naflavor.30.d
+	picture = GFX_populismwin
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SNC = {
+			has_completed_focus = SNC_elect_Lewis_Randolph_Donelson_Jr
+		}
+		NOT = {
+			has_global_flag = NAFL_SNC_populists_wins_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SNC_populists_wins_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.30.a
+		trigger = {
+			original_tag = SNC
+		}
+	}
+
+	option = {
+		name = naflavor.30.b
+		trigger = {
+			NOT = {
+				original_tag = SNC
+				original_tag = SLA
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.30.b
+		trigger = {
+			original_tag = SLA
+		}
+	}
+}
+
+news_event = { #Communist
+	id = naflavor.31
+	title = naflavor.31.t
+	desc = naflavor.31.d
+	picture = GFX_communistrevolution
+
+	major = yes
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SNC = {
+			has_completed_focus = SNC_Ellen_dawson
+		}
+		NOT = {
+			has_global_flag = NAFL_SNC_dawson_wins_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SNC_dawson_wins_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.31.a
+		trigger = {
+			original_tag = SNC
+		}
+	}
+
+	option = {
+		name = naflavor.31.b
+		trigger = {
+			NOT = {
+				original_tag = SNC
+				has_government = communism
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.31.c
+		trigger = {
+			NOT = {
+				original_tag = SNC
+			}
+			has_government = communism
+		}
+	}
+}
+
+news_event = { #Second Cristero War
+	id = naflavor.32
+	title = naflavor.32.t
+	desc = naflavor.32.d
+	picture = GFX_second_cristero_war
+
+	major = yes
+
+	is_triggered_only = yes
+	#fire_only_once = yes
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = naflavor.32.a
+		trigger = {
+			original_tag = MEX
+		}
+	}
+
+	option = {
+		name = naflavor.32.b
+		trigger = {
+			NOT = {
+				original_tag = MEX
+				original_tag = MDC
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.32.c
+		trigger = {
+			original_tag = MDC
+		}
+	}
+}
+
+news_event = { #Yucatan War
+	id = naflavor.33
+	title = naflavor.33.t
+	desc = naflavor.33.d
+	picture = GFX_yucatan_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor.33.a
+		trigger = {
+			original_tag = MYU
+			original_tag = MCA
+			original_tag = MQR
+		}
+	}
+
+	option = {
+		name = naflavor.33.b
+		trigger = {
+			NOT = {
+				original_tag = MYU
+				original_tag = MCA
+				original_tag = MQR
+				original_tag = COZ
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.33.c
+		trigger = {
+			original_tag = COZ
+		}
+	}
+}
+
+############### ADDED FORMABLE NEWS EVENTS, ALL HAVE TRIPLE DIGIT
+
+news_event = { #Confederacy Formed	
+	id = naflavor.100
+	title = naflavor.100.t
+	desc = naflavor.100.d
+	picture = GFX_nadflnewsevent100
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.100.a
+		trigger = {
+			NOT = { is_confederate_nation_trigger = yes }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.100.b
+
+		trigger = {
+			is_confederate_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.100.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Great Lakes Republic formed
+	id = naflavor.101
+	title = naflavor.101.t
+	desc = naflavor.101.d
+	picture = GFX_nadflnewsevent101
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.101.a
+		trigger = {
+			NOT = { is_greatlakes_nation_trigger = yes }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.101.b
+
+		trigger = {
+			is_greatlakes_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.101.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Carolina formed
+	id = naflavor.102
+	title = naflavor.102.t
+	desc = naflavor.102.d
+	picture = GFX_nadflnewsevent102
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.102.a
+		trigger = {
+			NOT = { 
+				original_tag = SNC
+				original_tag = SSC
+				original_tag = WDC
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.102.b
+		trigger = {
+			original_tag = SNC
+			original_tag = SSC
+		}
+	}
+
+	option = {
+		name = naflavor.102.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Desert formed
+	id = naflavor.103
+	title = naflavor.103.t
+	desc = naflavor.103.d
+	picture = GFX_nadflnewsevent103
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.103.a
+		trigger = {
+			NOT = { original_tag = SUT }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.102.b
+		trigger = {
+			original_tag = SUT
+		}
+	}
+
+	option = {
+		name = naflavor.102.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Dakota formed, Dakotan War event
+	id = naflavor.104
+	title = naflavor.104.t
+	desc = naflavor.104.d
+	picture = GFX_nadflnewsevent104
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.104.a
+		trigger = {
+			NOT = { 
+				original_tag = SND
+				original_tag = SSD
+				original_tag = WDC
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.104.b
+		trigger = {
+			OR = {
+				original_tag = SND
+				original_tag = SSD
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.104.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Great Plains formed
+	id = naflavor.105
+	title = naflavor.105.t
+	desc = naflavor.105.d
+	picture = GFX_nadflnewsevent105
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.105.a
+		trigger = {
+			is_greatplains_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.105.b
+		trigger = {
+			NOT = { is_greatplains_nation_trigger = yes }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.105.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Appalachia formed
+	id = naflavor.106
+	title = naflavor.106.t
+	desc = naflavor.106.d
+	picture = GFX_nadflnewsevent106
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.106.a
+		trigger = {
+			original_tag = SWV
+		}
+	}
+
+	option = {
+		name = naflavor.106.b
+		trigger = {
+			NOT = { original_tag = SWV }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.106.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #Mid-Atlantic Commune Formed
+	id = naflavor.107
+	title = naflavor.107.t
+	desc = naflavor.107.d
+	picture = GFX_nadflnewsevent107
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SPA = {
+			has_completed_focus = SPA_the_tri_state_commune
+		}
+		NOT = {
+			has_global_flag = NAFL_SPA_mid_atlantic_commune_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SPA_mid_atlantic_commune_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.107.a
+		trigger = {
+			original_tag = SPA
+		}
+	}
+
+	option = {
+		name = naflavor.107.b
+		trigger = {
+			NOT = { original_tag = SPA }
+			NOT = { original_tag = WDC }
+		}
+	}
+
+	option = {
+		name = naflavor.107.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #East-Coast Commune formed
+	id = naflavor.108
+	title = naflavor.108.t
+	desc = naflavor.108.d
+	picture = GFX_nadflnewsevent108
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SPA = {
+			has_completed_focus = SPA_the_eastern_commune
+		}
+		NOT = {
+			has_global_flag = NAFL_SPA_eastern_commune_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SPA_eastern_commune_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.108.a
+		trigger = {
+			original_tag = SPA
+		}
+	}
+
+	option = {
+		name = naflavor.108.b
+		trigger = {
+			NOT = { original_tag = SPA }
+		}
+	}
+}
+
+news_event = { #United Communes formed
+	id = naflavor.109
+	title = naflavor.109.t
+	desc = naflavor.109.d
+	picture = GFX_nadflnewsevent109
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SPA = {
+			has_completed_focus = SPA_the_united_states_commune
+		}
+		NOT = {
+			has_global_flag = NAFL_SPA_united_states_commune_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SPA_united_states_commune_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.109.a
+		trigger = {
+			original_tag = SPA
+		}
+	}
+
+	option = {
+		name = naflavor.109.b
+		trigger = {
+			NOT = { original_tag = SPA }
+		}
+	}
+}
+
+news_event = { #eugenics new england
+	id = naflavor.110
+	title = naflavor.110.t
+	desc = naflavor.110.d
+	picture = GFX_nadflnewsevent110
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Massachusetts_Empire
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_wickliffe_wins_news
+		}
+	}
+	immediate = {
+		set_global_flag = NAFL_SMA_wickliffe_wins_news
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.110.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.110.b
+		trigger = {
+			NOT = { original_tag = SMA }
+		}
+	}
+}
+
+news_event = { #commie new england
+	id = naflavor.111
+	title = naflavor.111.t
+	desc = naflavor.111.d
+	picture = GFX_nadflnewsevent111
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Socialist_Republic_of_New_England
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_commies_win_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SMA_commies_win_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	major = yes
+
+	option = {
+		name = naflavor.111.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.111.b
+		trigger = {
+			NOT = { original_tag = SMA }
+		}
+	}
+}
+
+news_event = { #new hibernia
+	id = naflavor.112
+	title = naflavor.112.t
+	desc = naflavor.112.d
+	picture = GFX_nadflnewsevent112
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SMA = {
+			has_completed_focus = SMA_Establish_New_Hibernia
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_hibernia_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SMA_hibernia_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.112.a
+		trigger = {
+			original_tag = SMA
+		}
+	}
+
+	option = {
+		name = naflavor.112.b
+		trigger = {
+			NOT = { original_tag = SMA }
+		}
+	}
+}
+
+news_event = { #lovecraft larp
+	id = naflavor.113
+	title = naflavor.113.t
+	desc = naflavor.113.d
+	picture = GFX_nadflnewsevent113
+
+	#is_triggered_only = yes
+	#fire_only_once = yes
+	trigger = {
+		SRI = {
+			has_completed_focus = SRI_proclaim_new_england
+		}
+		NOT = {
+			has_global_flag = NAFL_SMA_lovecraft_wins_news
+		}
+	}
+
+	immediate = {
+		set_global_flag = NAFL_SMA_lovecraft_wins_news
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	major = yes
+
+	option = {
+		name = naflavor.113.a
+		trigger = {
+			original_tag = SRI
+		}
+	}
+
+	option = {
+		name = naflavor.113.b
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+
+		}
+	}
+}
+
+news_event = { #SRI democratic new england -- decision
+	id = naflavor.114
+	title = naflavor.114.t
+	desc = naflavor.114.d
+	picture = GFX_nadflnewsevent114
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor.114.a
+		trigger = {
+			original_tag = SRI
+		}
+	}
+
+	option = {
+		name = naflavor.114.b
+
+		trigger = {
+			NOT = {
+				original_tag = SRI
+			}
+			NOT = {
+				original_tag = WDC
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.114.c
+		
+		trigger = {
+			original_tag = WDC
+		}
+	}
+}
+
+news_event = { #generic new england
+	id = naflavor.115
+	title = naflavor.115.t
+	desc = naflavor.115.desc
+	picture = GFX_nadflnewsevent1
+
+	is_triggered_only = yes
+
+	major = yes
+	
+	option = {
+		name = naflavor.115.a
+		trigger = {
+			is_new_england_nation_trigger = yes
+		}
+	}
+	option = {
+		name = naflavor.115.b
+		trigger = {
+			NOT = { is_new_england_nation_trigger = yes }	
+		}
+	}
+	option = {
+		name = naflavor.115.c
+		trigger = {
+			tag = WDC
+		}
+	}
+}
+
+# Formation of American Bund 
+news_event = {
+	id = naflavor.116
+	title = naflavor.116.t
+	desc = naflavor.116.desc
+	picture = GFX_nadflnewsevent2
+
+	is_triggered_only = yes
+
+	major = yes
+	
+	option = {
+		name = naflavor.116.a
+		trigger = {
+			OR = {
+				original_tag = SWI
+				original_tag = SIA
+				original_tag = SMO
+				original_tag = SMN
+				original_tag = SIL
+				original_tag = SIN
+				original_tag = SOH
+				original_tag = SKY
+				original_tag = SPA
+				original_tag = SWV
+				original_tag = SNY
+				original_tag = NYC
+				original_tag = SND
+				original_tag = SSD
+				original_tag = SNE
+				original_tag = SKS
+				original_tag = SMI
+			}
+		}
+	}
+	option = {
+		name = naflavor.116.b
+		trigger = {
+			NOT = { original_tag = SWI }
+			NOT = { original_tag = SIA }
+			NOT = { original_tag = SMO }
+			NOT = { original_tag = SMN }
+			NOT = { original_tag = SIL }
+			NOT = { original_tag = SIN }
+			NOT = { original_tag = SOH }
+			NOT = { original_tag = SKY }
+			NOT = { original_tag = SPA }
+			NOT = { original_tag = SWV }
+			NOT = { original_tag = SNY }
+			NOT = { original_tag = NYC }
+			NOT = { original_tag = SND }
+			NOT = { original_tag = SSD }
+			NOT = { original_tag = SNE }
+			NOT = { original_tag = SKS }
+			NOT = { original_tag = SMI }
+		}
+	}
+}
+
+news_event = { # new afrika
+	id = naflavor.117
+	title = naflavor.117.t
+	desc = naflavor.117.desc
+	picture = GFX_nadflnews117
+
+	is_triggered_only = yes
+
+	major = yes
+	
+	option = {
+		name = naflavor.117.a
+		trigger = {
+			OR = {
+				tag = FNS
+				tag = DOU
+				tag = SHE
+				tag = JAM
+			}
+		}
+	}
+	option = {
+		name = naflavor.117.b
+		trigger = {
+			NOT = {
+				tag = FNS
+				tag = DOU
+				tag = SHE
+				tag = JAM
+				original_tag = SFL
+				original_tag = STX
+			}
+		}
+	}
+
+	option = {
+		name = naflavor.117.c
+		trigger = {
+			original_tag = SFL
+			original_tag = STX
+		}
+	}
+}
+
+news_event = { #commie csa
+	id = naflavor.118
+	title = naflavor.118.t
+	desc = naflavor.118.d
+	picture = GFX_nadflnews118
+
+	is_triggered_only = yes
+
+	major = yes
+	
+	option = {
+		name = naflavor.118.a
+		trigger = {
+			is_confederate_nation_trigger = yes
+		}
+	}
+
+	option = {
+		name = naflavor.118.b
+		trigger = {
+			NOT = { is_confederate_nation_trigger = yes }
+		}
+	}
+
+}
+
+################################################################################################
+####################################
+######################## FALL OF CITIES EVENTS
+####################################
+################################################################################################
+
+### baltimore - DC
+
+#news_event = {
+#	id = naflavor.200
+#	title = naflavor.200.t
+#	desc = naflavor.200.d
+#	picture = GFX_naflnews200
+#	
+#	major = yes
+#	
+#	trigger = {
+#		45 = { is_controlled_by = WDC }
+#		45 = { is_owned_by = SMD }
+#		WDC = { has_war_with = SMD }
+#		NOT = { has_global_flag = fall_of_baltimore_wdc }
+#	}
+#	
+#	immediate = {
+#		set_global_flag = fall_of_baltimore_wdc
+#	}
+#	
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+#	
+#	option = {
+#		name = naflavor.200.a
+#		trigger = {
+#			NOT = {
+#				TAG = WDC
+#				TAG = SMD
+#			}
+#		}
+#	}
+#	option = {
+#		name = naflavor.200.b
+#		trigger = { TAG = WDC }
+#	}
+#	option = {
+#		name = naflavor.201.c
+#		trigger = { TAG = SMD }
+#	}
+#}
+#### DC - maryland
+news_event = {
+	id = naflavor.201
+	title = naflavor.201.t
+	desc = naflavor.201.d
+	picture = GFX_naflnews201
+	
+	major = yes
+	
+	trigger = {
+		44 = { is_controlled_by = SMD }
+		44 = { is_owned_by = WDC }
+		WDC = { has_war_with = SMD }
+		NOT = { has_global_flag = fall_of_washington_dc }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_washington_dc
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = {
+		name = naflavor.201.a
+		trigger = {
+			NOT = {
+				TAG = WDC
+				TAG = SMD
+			}
+		}
+	}
+	option = {
+		name = naflavor.201.b
+		trigger = { TAG = SMD }
+	}
+	option = {
+		name = naflavor.201.c
+		trigger = { TAG = WDC }
+	}
+}
+####philly - DC
+#news_event = {
+#	id = naflavor.202
+#	title = naflavor.202.t
+#	desc = naflavor.202.d
+#	picture = GFX_naflnews202
+#	
+#	major = yes
+#	
+#	trigger = {
+#		46 = { is_controlled_by = WDC }
+#		46 = { is_owned_by = SPA }
+#		WDC = { has_war_with = SPA }
+#		NOT = { has_global_flag = fall_of_philidelphia }
+#	}
+#	
+#	immediate = {
+#		set_global_flag = fall_of_philidelphia
+#	}
+#	
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+#	
+#	option = {
+#		name = naflavor.202.a
+#		trigger = {
+#			NOT = {
+#				TAG = WDC
+#				TAG = SPA
+#			}
+#		}
+#	}
+#	option = {
+#		name = naflavor.202.b
+#		trigger = { TAG = WDC }
+#	}
+#	option = {
+#		name = naflavor.202.c
+#		trigger = { TAG = SPA }
+#	}
+#}
+#### manhattan - DC
+#news_event = {
+#	id = naflavor.203
+#	title = naflavor.203.t
+#	desc = naflavor.203.d
+#	picture = GFX_naflnews203
+#	
+#	major = yes
+#	
+#	trigger = {
+#		27 = { is_controlled_by = WDC }
+#		27 = { is_owned_by = NYC }
+#		WDC = { has_war_with = NYC }
+#		NOT = { has_global_flag = fall_of_manhattan }
+#	}
+#	
+#	immediate = {
+#		set_global_flag = fall_of_manhattan
+#	}
+#	
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+#	
+#	option = {
+#		name = naflavor.203.a
+#		trigger = {
+#			NOT = {
+#				TAG = WDC
+#				TAG = NYC
+#			}
+#		}
+#	}
+#	option = {
+#		name = naflavor.203.b
+#		trigger = { TAG = WDC }
+#	}
+#	option = {
+#		name = naflavor.203.c
+#		trigger = { TAG = NYC }
+#	}
+#}
+#### Boston - DC
+#news_event = {
+#	id = naflavor.204
+#	title = naflavor.204.t
+#	desc = naflavor.204.d
+#	picture = GFX_naflnews204
+#	
+#	major = yes
+#	
+#	trigger = {
+#		5 = { is_controlled_by = WDC }
+#		5 = { is_owned_by = SMA }
+#		WDC = { has_war_with = SMA }
+#		NOT = { has_global_flag = fall_of_boston }
+#	}
+#	
+#	immediate = {
+#		set_global_flag = fall_of_boston
+#	}
+#	
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+#	
+#	option = {
+#		name = naflavor.204.a
+#		trigger = {
+#			NOT = {
+#				TAG = WDC
+#				TAG = SMA
+#			}
+#		}
+#	}
+#	option = {
+#		name = naflavor.204.b
+#		trigger = { TAG = WDC }
+#	}
+#	option = {
+#		name = naflavor.204.c
+#		trigger = { TAG = SMA }
+#	}
+#}
+#
+#news_event = {
+#	id = naflavor.205
+#	title = naflavor.205.t
+#	desc = naflavor.205.d
+#	picture = GFX_naflnews205
+#	
+#	major = yes
+#	
+#	trigger = {
+#		358 = { is_controlled_by = WDC }
+#		358 = { is_owned_by = SVA }
+#		WDC = { has_war_with = SVA }
+#		NOT = { has_global_flag = fall_of_richmond }
+#	}
+#	
+#	immediate = {
+#		set_global_flag = fall_of_richmond
+#	}
+#	
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+#	
+#	option = {
+#		name = naflavor.205.a
+#		trigger = {
+#			NOT = {
+#				TAG = WDC
+#				TAG = SVA
+#			}
+#		}
+#	}
+#	option = {
+#		name = naflavor.205.b
+#		trigger = { TAG = WDC }
+#	}
+#	option = {
+#		name = naflavor.205.c
+#		trigger = { TAG = SVA }
+#	}
+#}
+#
+################################################################
+
+country_event = {
+	id = naflavor_newfrance.1
+	title = naflavor_newfrance.1.t
+	desc = naflavor_newfrance.1.d
+	picture = GFX_fracancapital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_newfrance.1.a
+
+		set_capital = { state = 34 }
+		add_stability = 0.08
+		add_political_power = -75
+	}
+
+	option = {
+		name = naflavor_newfrance.1.b
+		
+		add_political_power = 50
+	}
+}
+
+news_event = {
+	id = naflavor_newfrance.2
+	title = naflavor_newfrance.2.t
+	desc = naflavor_newfrance.2.d
+	picture = GFX_naflavorfrenchcanada
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor_newfrance.2.a
+		trigger = {
+			original_tag = PQC
+		}
+	}
+
+	option = {
+		name = naflavor_newfrance.2.b
+		trigger = {
+			NOT = { original_tag = PQC }
+		}
+	}
+}
+
+news_event = {
+	id = naflavor_newfrance.3
+	title = naflavor_newfrance.3.t
+	desc = naflavor_newfrance.3.d
+	picture = GFX_naflavornewfrance
+
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = naflavor_newfrance.3.a
+		trigger = {
+			original_tag = PQC
+		}
+	}
+
+	option = {
+		name = naflavor_newfrance.3.b
+		trigger = {
+			NOT = { original_tag = PQC }
+		}
+	}
+}
+
+##############################################################################################
+
+country_event = {
+	id = naflavor_formable.1
+	title = naflavor_formable.1.t
+	desc = naflavor_formable.1.desc
+	picture = GFX_newafrika_capital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.1.a
+		trigger = {
+			241 = { is_capital = no }
+			controls_state = 241
+		}
+		set_capital = { state = 241 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.1.b
+		trigger = {
+			752 = { is_capital = no }
+			controls_state = 752
+		}
+		set_capital = { state = 752 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.1.c
+		trigger = {
+			74 = { is_capital = no }
+			controls_state = 74
+		}
+		set_capital = { state = 74 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.1.d
+		trigger = {
+			755 = { is_capital = no }
+			controls_state = 755
+		}
+		set_capital = { state = 755 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.1.e
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = naflavor_formable.2
+	title = naflavor_formable.2.t
+	desc = naflavor_formable.2.desc
+	picture = GFX_confederateflag_com
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.2.a
+		set_cosmetic_tag = confederate_states_communist
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.2.b
+		set_cosmetic_tag = confederate_states_communist_2
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.2.c
+		set_cosmetic_tag = confederate_states_communist_3
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.2.d
+		set_cosmetic_tag = confederate_states_communist_4
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.3
+	title = naflavor_formable.3.t
+	desc = naflavor_formable.3.desc
+	picture = GFX_confederatecapital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.3.a
+		trigger = {
+			358 = { is_capital = no }
+			controls_state = 358
+		}
+		set_capital = { state = 358 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.3.b
+		trigger = {
+			23 = { is_capital = no }
+			controls_state = 23
+		}
+		set_capital = { state = 23 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.3.c
+		trigger = {
+			74 = { is_capital = no }
+			controls_state = 74
+		}
+		set_capital = { state = 74 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.3.d
+		trigger = {
+			73 = { is_capital = no }
+			controls_state = 73
+		}
+		set_capital = { state = 73}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.3.e
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = naflavor_formable.4
+	title = naflavor_formable.4.t
+	desc = naflavor_formable.4.desc
+	picture = GFX_confederateflag_prog
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.4.a
+		set_cosmetic_tag = confederate_states_progressive
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.4.b
+		set_cosmetic_tag = confederate_states_progressive_3
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.4.c
+		set_cosmetic_tag = confederate_states_progressive_2
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = naflavor_formable.5
+	title = naflavor_formable.5.t
+	desc = naflavor_formable.5.desc
+	picture = GFX_confederateflag
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.5.a
+		set_cosmetic_tag = confederate_states
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.100 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.5.b
+		set_cosmetic_tag = confederate_states_2
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.100 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.5.c
+		set_cosmetic_tag = confederate_states_3
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.100 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.5.d
+		set_cosmetic_tag = confederate_states_4
+		hidden_effect = {
+			country_event = { id = naflavor_formable.3 days = 10 }
+			news_event = { id = naflavor.100 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = naflavor_formable.6
+	title = naflavor_formable.6.t
+	desc = naflavor_formable.6.desc
+	#picture = GFX_
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.6.a
+		hidden_effect = {
+			FROM = {
+				country_event = { id = naflavor_formable.7 days = 3 }
+			}
+		}
+	}
+
+	option = {
+		name = naflavor_formable.6.b
+		hidden_effect = {
+			FROM = {
+				country_event = { id = naflavor_formable.7 days = 3 }
+			}
+		}
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.7
+	title = naflavor_formable.7.t
+	desc = naflavor_formable.7.desc
+	#picture = GFX_
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.7.a
+		ROOT = { 
+			annex_country = {
+				target = JAM
+				transfer_troops = yes
+			} 
+		}
+
+		hidden_effect = {
+			479 = { add_core_of = ROOT }
+		}
+	}
+}
+
+country_event = {
+	id = naflavor_formable.8
+	title = naflavor_formable.8.t
+	desc = naflavor_formable.8.desc
+	#picture = GFX_
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.8.a
+		create_wargoal = {
+			type = annex_everything
+			target = JAM
+		}
+
+		hidden_effect = {
+			479 = { add_core_of = ROOT }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.8.b
+		add_war_support = -0.05
+	}
+}
+
+country_event = {
+	id = naflavor_formable.9
+	title = naflavor_formable.9.t
+	desc = naflavor_formable.9.desc
+	picture = GFX_canadianflag
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.9.a
+		set_cosmetic_tag = NAFL_canada_generic
+		hidden_effect = {
+			country_event = { id = naflavor_formable.10 days = 10 }
+			#news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+
+	option = {
+		name = naflavor_formable.9.b
+		set_cosmetic_tag = NAFL_canada_generic1
+		hidden_effect = {
+			country_event = { id = naflavor_formable.10 days = 10 }
+			#news_event = { id = naflavor.118 days = 1 }
+		}
+	}
+}
+
+country_event = {
+	id = naflavor_formable.10
+	title = naflavor_formable.10.t
+	desc = naflavor_formable.10.desc
+	picture = GFX_canadiancapital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.10.a
+		trigger = {
+			33 = { is_capital = no }
+			controls_state = 33
+		}
+		set_capital = { state = 33 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.10.b
+		trigger = {
+			30 = { is_capital = no }
+			controls_state = 30
+		}
+		set_capital = { state = 30 }
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.10.c
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = naflavor_formable.11
+	title = naflavor_formable.11.t
+	desc = naflavor_formable.11.desc
+	picture = GFX_illinois4
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.11.a
+		
+		add_war_support = 0.05
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.12
+	title = naflavor_formable.12.t
+	desc = naflavor_formable.12.desc
+	picture = GFX_illinois4
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.12.a
+		add_stability = -0.05
+		add_war_support = 0.1
+		custom_effect_tooltip = SDE_columbian_claims_tt
+		hidden_effect = {
+			set_country_flag = SDE_columbian_dreams
+			claim_virginia = yes
+			claim_maryland = yes
+			claim_west_virginia = yes
+		}
+	}
+
+	option = {
+		name = naflavor_formable.12.b
+		add_stability = 0.01
+		custom_effect_tooltip = SDE_loser_tt
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.13
+	title = naflavor_formable.13.t
+	desc = naflavor_formable.13.desc
+	picture = GFX_canadiancapital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.13.a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = naflavor_formable.13.b
+		trigger = {
+			45 = { is_capital = no }
+			controls_state = 45
+		}
+		set_capital = { state = 45 }
+	}
+
+	option = {
+		name = naflavor_formable.13.c
+		trigger = {
+			358 = { is_capital = no }
+			controls_state = 358
+		}
+		set_capital = { state = 358 }
+	}
+
+	option = {
+		name = naflavor_formable.13.d
+		trigger = {
+			44 = { is_capital = no }
+			controls_state = 44
+		}
+		set_capital = { state = 44 }
+		add_stability = -0.01
+		custom_effect_tooltip = SDE_brandon_tt
+		hidden_effect = {
+			country_event = { id = naflavor_formable.14 days = 30}
+		}
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.14
+	title = naflavor_formable.14.t
+	desc = naflavor_formable.14.desc
+	#picture = GFX_canadiancapital
+
+	is_triggered_only = yes
+
+	option = {
+		name = naflavor_formable.14.a
+		add_political_power = -10
+	}
+
+	option = {
+		name = naflavor_formable.14.b
+		add_stability = -0.01
+		custom_effect_tooltip = SDE_brandon_2_tt
+		hidden_effect = {
+			set_global_flag = SDE_biden_awakes
+		}
+	}
+
+}
+
+country_event = {
+	id = naflavor_formable.15
+	title = naflavor_formable.15.t
+	desc = naflavor_formable.15.desc
+	picture = GFX_dark_brandon
+
+	trigger = {
+		tag = SDE
+		date > 1942.11.20
+		has_global_flag = SDE_biden_awakes
+	}
+
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	immediate = {
+		clr_global_flag = SDE_biden_awakes
+	}
+
+	option = {
+		name = naflavor_formable.15.a
+		custom_effect_tooltip = SDE_brandon_3_tt
+		create_country_leader = {
+			name = "Joe Biden"
+			desc = POLITICS_JOE_BIDEN_DESC
+			picture = GFX_SDE_dark_brandon
+			ideology = bidenism
+			traits = {
+				dark_brandon
+				sleepy
+			}
+		}
+
+		set_politics = {
+			ruling_party = progressivism
+			elections_allowed = no
+		}
+		
+		add_popularity = {
+			ideology = progressivism
+			popularity = 0.5
+		}
+
+		hidden_effect = {
+			core_the_united_states = yes
+			set_cosmetic_tag = dark_brandon_USA
+		}
+
+	}
+
+}
