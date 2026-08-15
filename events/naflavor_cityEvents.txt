@@ -1,6 +1,6 @@
 ﻿add_namespace = naflavor_cityfall
 
-news_event = {
+news_event = { # fall of DC
 	id = naflavor_cityfall.1
 	title = naflavor_cityfall.1.t
 	desc = naflavor_cityfall.1.desc
@@ -44,7 +44,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { #Fall of Chicago
 	id = naflavor_cityfall.2
 	title = naflavor_cityfall.2.t
 	desc = naflavor_cityfall.2.desc
@@ -88,7 +88,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { Fall of Cleveland
 	id = naflavor_cityfall.3
 	title = naflavor_cityfall.3.t
 	desc = naflavor_cityfall.3.desc
@@ -132,7 +132,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { # Fall of Boston
 	id = naflavor_cityfall.4
 	title = naflavor_cityfall.4.t
 	desc = naflavor_cityfall.4.desc
@@ -176,7 +176,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { # Fall of Manhattan
 	id = naflavor_cityfall.5
 	title = naflavor_cityfall.5.t
 	desc = naflavor_cityfall.5.desc
@@ -220,7 +220,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { #Fall of Richmond
 	id = naflavor_cityfall.6
 	title = naflavor_cityfall.6.t
 	desc = naflavor_cityfall.6.desc
@@ -264,7 +264,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { # Fall of Atlanta
 	id = naflavor_cityfall.7
 	title = naflavor_cityfall.7.t
 	desc = naflavor_cityfall.7.desc
@@ -308,7 +308,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { # Fall of Miami
 	id = naflavor_cityfall.8
 	title = naflavor_cityfall.8.t
 	desc = naflavor_cityfall.8.desc
@@ -352,7 +352,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { #Fall of Nashville
 	id = naflavor_cityfall.9
 	title = naflavor_cityfall.9.t
 	desc = naflavor_cityfall.9.desc
@@ -396,7 +396,7 @@ news_event = {
 	}
 }
 
-news_event = {
+news_event = { #fall of dallas
 	id = naflavor_cityfall.10
 	title = naflavor_cityfall.10.t
 	desc = naflavor_cityfall.10.desc
