@@ -182,7 +182,7 @@ reintegrate_western_reserve:0 "The Western Reserve"
 ###### NEW AFRIKA 
 #########################################################
 form_new_afrika_category:0 "The New Afrikan Idea"
-form_new_afrika_category_desc:0 "For centuries, our people have suffered under the boot of our White Oppressors. No more will we tolerate the pseudo-enslavement of our fellow Negros, and no more will we be subjected to the racism and segregation we face. Only through the liberation of the Negro in the deep-south can we achieve true freedom, and finally Free the Land."
+form_new_afrika_category_desc:0 "For centuries, our people have suffered under the boot of our white oppressors. No more will we tolerate the pseudo-enslavement of our fellow African-Americans, and no more will we be subjected to the racism and segregation we face. Only through the liberation of the Negro in the deep-south can we achieve true freedom, and finally Free the Land."
 
 form_new_afrika:0 "Proclaim New Afrika"
 new_afrika_core_FLpanhandle:0 "Liberate the Floridan Panhandle"
@@ -229,24 +229,19 @@ leftist_integrate_west_virginia:0 "Integrate West Virginia"
 confederate_states_communist_2:0 "Confederation of American Workers"
 confederate_states_communist_2_DEF:0 "the Confederation of American Workers"
 confederate_states_communist_2_ADJ:0 "Confederate"
-
 confederate_states_communist_3:0 "Confederation of American Workers"
 confederate_states_communist_3_DEF:0 "the Confederation of American Workers"
 confederate_states_communist_3_ADJ:0 "Confederate"
-
 confederate_states_communist_4:0 "Confederation of American Workers"
 confederate_states_communist_4_DEF:0 "the Confederation of American Workers"
 confederate_states_communist_4_ADJ:0 "Confederate"
 
-
 confederate_states_progressive:0 "Dixieland Confederacy"
 confederate_states_progressive_DEF:0 "the Dixieland Confederacy"
 confederate_states_progressive_ADJ:0 "Dixielander"
-
 confederate_states_progressive_2:0 "Dixieland Confederacy"
 confederate_states_progressive_2_DEF:0 "the Dixieland Confederacy"
 confederate_states_progressive_2_ADJ:0 "Dixielander"
-
 confederate_states_progressive_3:0 "Dixieland Confederacy"
 confederate_states_progressive_3_DEF:0 "the Dixieland Confederacy"
 confederate_states_progressive_3_ADJ:0 "Dixielander"
@@ -272,7 +267,6 @@ confederate_states_2_longism_ADJ:0 "Confederate"
 confederate_states_2_progressivism:0 "Confederated States of America"
 confederate_states_2_progressivism_DEF:0 "the Confederated States of America"
 confederate_states_2_progressivism_ADJ:0 "Confederate"
-
 confederate_states_3_neutrality:0 "Confederate States of America"
 confederate_states_3_neutrality_DEF:0 "the Confederate States of America"
 confederate_states_3_neutrality_ADJ:0 "Confederate"
@@ -291,7 +285,6 @@ confederate_states_3_longism_ADJ:0 "Confederate"
 confederate_states_3_progressivism:0 "Confederated States of America"
 confederate_states_3_progressivism_DEF:0 "the Confederated States of America"
 confederate_states_3_progressivism_ADJ:0 "Confederate"
-
 confederate_states_4_neutrality:0 "Confederate States of America"
 confederate_states_4_neutrality_DEF:0 "the Confederate States of America"
 confederate_states_4_neutrality_ADJ:0 "Confederate"
@@ -327,7 +320,6 @@ NAFL_canada_generic_longism_DEF:0 "the Canadian Confederation"
 NAFL_canada_generic_progressivism:0 "Canadian Federation"
 NAFL_canada_generic_progressivism_DEF:0 "the Canadian Federation"
 NAFL_canada_generic_ADJ:0 "Canadian"
-
 NAFL_canada_generic1:0 "Canadian Confederation"
 NAFL_canada_generic1_DEF:0 "the Canadian Confederation"
 NAFL_canada_generic1_democratic:0 "Canadian Republic"
@@ -367,18 +359,18 @@ delmarva_decision_tt:0 "§YWith the proclamation of Delmarva§!, we may be able 
 SDE_seize_eastern_shore:0 "Seize the Virginian Eastern Shore"
 delmarva_states:0 "The Delmarva Peninsula"
 
-DELMARVA:0 "Delmarvan Federal Republic"
-DELMARVA_DEF:0 "the Delmarvan Federal Republic"
+DELMARVA:0 "Federal Republic of Delmarva"
+DELMARVA_DEF:0 "the Federal Republic of Delmarva"
 DELMARVA_democratic:0 "Delmarvan Federal Republic"
 DELMARVA_democratic_DEF:0 "the Delmarvan Federal Republic"
 DELMARVA_communism:0 "Delmarvan Democratic Republic"
 DELMARVA_communism_DEF:0 "the Delmarvan Democratic Republic"
 DELMARVA_fascism:0 "Delmarvan Nationalist State"
 DELMARVA_fascism_DEF:0 "the Delmarvan Nationalist State"
-DELMARVA_longism:0 "Delmarvan Federal Republic"
-DELMARVA_longism_DEF:0 "the Delmarvan Federal Republic"
-DELMARVA_progressivism:0 "Delmarvan Federal Republic"
-DELMARVA_progressivism_DEF:0 "the Delmarvan Federal Republic"
+DELMARVA_longism:0 "Federal Republic of Delmarva"
+DELMARVA_longism_DEF:0 "the Federal Republic of Delmarva"
+DELMARVA_progressivism:0 "Federal Republic of Delmarva"
+DELMARVA_progressivism_DEF:0 "the Federal Republic of Delmarva"
 DELMARVA_ADJ:0 "Delmarvan"
 
 
@@ -402,8 +394,6 @@ SDE_columbia_ADJ:0 "Columbian"
 
 SDE_columbian_claims_tt:0 "§YWe will get claims on the lands of this proposed Commonwealth.§!"
 SDE_loser_tt:0 "Well, you're no fun"
-
-
 
 SDE_brandon_tt:0 "§RAre you really sure?§!"
 SDE_brandon_2_tt:0 "§RThe strange light flashings continue...§!"
@@ -435,8 +425,8 @@ american_italy:0 "Vespuccia"
 american_italy_DEF:0 "Vespuccia"
 american_italy_democratic:0 "Republic of Vespuccia"
 american_italy_democratic_DEF:0 "the Republic of Vespuccia"
-american_italy_communism:0 "Vespuccian People's Union"
-american_italy_communism_DEF:0 "the Vespuccian People's Union"
+american_italy_communism:0 "People's Union of Vespuccia"
+american_italy_communism_DEF:0 "the People's Union of Vespuccia"
 american_italy_fascism:0 "Vespuccian Social Republic"
 american_italy_fascism_DEF:0 "the Vespuccian Social Republic"
 american_italy_longism:0 "State of Vespuccia"

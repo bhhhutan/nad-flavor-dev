@@ -61,8 +61,8 @@
     GLAKES_neutrality:0 "Great Lakes"
     GLAKES_neutrality_DEF:0 "the Great Lakes"
     GLAKES_neutrality_ADJ:0 "Great Laker"
-    GLAKES_communism:0 "Great Lakes Soviet Socialist Republic"
-    GLAKES_communism_DEF:0 "the Great Lakes Soviet Socialist Republic"
+    GLAKES_communism:0 "Council Republic of the Great Lakes"
+    GLAKES_communism_DEF:0 "the Council Republic of the Great Lakes"
     GLAKES_communism_ADJ:0 "Great Laker"
     GLAKES_fascism:0 "Unitary State of the Great Lakes"
     GLAKES_fascism_DEF:0 "the Unitary State of the Great Lakes"
@@ -74,20 +74,20 @@
     GLAKES_progressivism_DEF:0 "the Great Lakes Republic"
     GLAKES_progressivism_ADJ:0 "Great Laker" 
 
-    SPA_Anarchy:0 "Pennsylvanian Commune"
-    SPA_Anarchy_DEF:0 "the Pennsylvanian Commune"
+    SPA_Anarchy:0 "Federation of Pennsylvanian Communes"
+    SPA_Anarchy_DEF:0 "the Federation of Pennsylvanian Communes"
     SPA_Anarchy_ADJ:0 "Anarchists"
 
-    TRI_STATE_COMMUNE:0 "Mid-Atlantic Commune"
-    TRI_STATE_COMMUNE_DEF:0 "the Mid-Atlantic Commune"
+    TRI_STATE_COMMUNE:0 "Federation of Mid-Atlantic Communes"
+    TRI_STATE_COMMUNE_DEF:0 "the Federation of Mid-Atlantic Communes"
     TRI_STATE_COMMUNE_ADJ:0 "Anarchist"
 
-    EASTERN_COMMUNE:0 "Commune of the East Coast"
-    EASTERN_COMMUNE_DEF:0 "the Commune of the East Coast"
+    EASTERN_COMMUNE:0 "Federation East Coast Communes"
+    EASTERN_COMMUNE_DEF:0 "the Federation East Coast Communes"
     EASTERN_COMMUNE_ADJ:0 "Anarchist"
     
-    UNITED_STATES_COMMUNE:0 "United Communes of America"
-    UNITED_STATES_COMMUNE_DEF:0 "The United Communes of America"
+    UNITED_STATES_COMMUNE:0 "Federation of American Communes"
+    UNITED_STATES_COMMUNE_DEF:0 "the Federation of American Communes"
     UNITED_STATES_COMMUNE_ADJ:0 "Anarchist"
     
     FLOROCARIBBEAN:0 "Floro-Caribbean Republic"
@@ -139,11 +139,11 @@
     irish_mass_democratic:0 "Republic of New Hibernia"
     irish_mass_democratic_DEF:0 "the Republic of New Hibernia"
     irish_mass_democratic_ADJ:0 "New Hibernian"
-    irish_mass_communism:0 "New Hibernian Communes"
-    irish_mass_communism_DEF:0 "the New Hibernian Communes"
+    irish_mass_communism:0 "New Hibernian Council Republic"
+    irish_mass_communism_DEF:0 "the New Hibernian Council Republic"
     irish_mass_communism_ADJ:0 "New Hibernian"
-    irish_mass_fascism:0 "Imperium of New Hibernia"
-    irish_mass_fascism_DEF:0 "the Imperium of New Hibernia"
+    irish_mass_fascism:0 "New Hibernia"
+    irish_mass_fascism_DEF:0 "New Hibernia"
     irish_mass_fascism_ADJ:0 "New Hibernian"
     irish_mass_progressivism:0 "Republic of New Hibernia"
     irish_mass_progressivism_DEF:0 "the Republic of New Hibernia"
@@ -168,8 +168,8 @@
     Western_Canadian_Canada_DEF:0 "the Republic of West Canada"
     Western_Canadian_Canada_fascism:0 "State of Borealia"
     Western_Canadian_Canada_fascism_DEF:0 "the State of Borealia"
-    Western_Canadian_Canada_communism:0 "Socialist State of Borealia"
-    Western_Canadian_Canada_communism_DEF:0 "the Socialist State of Borealia"
+    Western_Canadian_Canada_communism:0 "Socialist Republic of Borealia"
+    Western_Canadian_Canada_communism_DEF:0 "the Socialist Republic of Borealia"
     Western_Canadian_Canada_progressivism:0 "Farmer's Union of West Canada"
     Western_Canadian_Canada_progressivism_DEF:0 "the Farmer's Union of West Canada"
     Western_Canadian_Canada_ADJ:0 "West Canadian"
@@ -195,8 +195,8 @@
     CELTIC_progressivism_DEF:0 "the Maritime Republic"
     CELTIC_progressivism_ADJ:0 "Maritimer"
     
-    SOH_USA_COMMIE:0 "American Soviet Socialist Republic"
-    SOH_USA_COMMIE_DEF:0 "The American Soviet Socialist Republic"
+    SOH_USA_COMMIE:0 "Union of American Soviet Republics"
+    SOH_USA_COMMIE_DEF:0 "the Union of American Soviet Republics"
     SOH_USA_COMMIE_ADJ:0 "American"
 
     #########################################################
@@ -699,7 +699,7 @@
     SUT_Deseret_Empire_DEF:0 "Deseret"
     SUT_Deseret_Empire_ADJ:0 "Mormon"
 
-    SWA_pacifica:0 "Pacifican Provisional Government"
+    SWA_pacifica:0 "Provisional Government of the Pacific"
     SWA_pacifica_DEF:0 "The Provisional Government of the Pacific"
     SWA_pacifica_ADJ:0 "Pacifican"
 
@@ -770,8 +770,8 @@
     COZ_rival_mexico_DEF:0 "The Mexican Government of National Salvation"
     COZ_rival_mexico_ADJ:0 "Mexican"
 
-    SRI_junta_neweng_neutrality:0 "New England Republic"
-    SRI_junta_neweng_neutrality_DEF:0 "The New England Republic"
+    SRI_junta_neweng_neutrality:0 "State of New England"
+    SRI_junta_neweng_neutrality_DEF:0 "the State of New England"
     SRI_junta_neweng_fascism:0 "New English Military District"
     SRI_junta_neweng_fascism_DEF:0 "The New English Military District"
     SRI_junta_neweng_ADJ:0 "New English"
@@ -907,7 +907,7 @@
     SMI_SOH_SSSR:0 "Michigan Soviet Socialist Republic"
     SMI_SOH_SSSR_DEF:0 "The Michigan Soviet Socialist Republic" 
 
-    SIN_SOH_SSSR:0 "Indiana Soviet Socialist Repuiblic"
+    SIN_SOH_SSSR:0 "Indiana Soviet Socialist Republic"
     SIN_SOH_SSSR_DEF:0 "The Indiana Soviet Socialist Republic"
 
     SPA_SOH_SSSR:0 "Pennsylvanian Soviet Socialist Republic"
@@ -1029,3 +1029,23 @@
     SME_CAN_thirteen_colonies_tag:0 "The Thirteen Colonies"
     SME_CAN_thirteen_colonies_tag_DEF:0 "The Thirteen Colonies"
     SME_CAN_thirteen_colonies_tag_ADJ:0 "Colonies"
+
+    PQC_united_canada:0 "Republic of Canada"
+    PQC_united_canada_DEF:0 "The Canadian Republic"
+    PQC_united_canada_ADJ:0 "Canadian"
+
+    PQC_united_canada_fascist:0 "Canadian Empire"
+    PQC_united_canada_fascist_DEF:0 "The Empire of Canada"
+    PQC_united_canada_fascist_ADJ:0 "Canadian"
+
+    PQC_canada_church_maurice_tag:0 "Republic of Canada"
+    PQC_canada_church_maurice_tag_DEF:0 "The Canadian Republic"
+    PQC_canada_church_maurice_tag_ADJ:0 "Canadian"
+
+
+
+    
+###SOUTH CAROLINA
+SSC_cotton_king_tag:0 "Cotton King"
+SSC_cotton_king_tag_DEF:0 "Cotton King"
+SSC_cotton_king_tag_ADJ:0 "Cotton King"
